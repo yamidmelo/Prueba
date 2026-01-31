@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Calculadora Inteligente</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="calculator-container">
+    <h1>Calculadora Inteligente</h1>
+
+    <div class="display-container">
+      <input id="display" type="text" readonly />
+      <div id="result"></div>
+    </div>
+
+    <div class="mode-toggle">
+      <button id="basic-mode" class="active">Básica</button>
+      <button id="sci-mode">Científica</button>
+    </div>
+
+    <div class="buttons-grid basic-grid">
+      <!-- Básica -->
+      <button data-action="clear">C</button>
+      <button data-action="del">⌫</button>
+      <button data-value="(">(</button>
+      <button data-value=")">)</button>
+
+      <button data-value="7">7</button>
+      <button data-value="8">8</button>
+      <button data-value="9">9</button>
+      <button data-value="/">÷</button>
+
+      <button data-value="4">4</button>
+      <button data-value="5">5</button>
+      <button data-value="6">6</button>
+      <button data-value="*">×</button>
+
+      <button data-value="1">1</button>
+      <button data-value="2">2</button>
+      <button data-value="3">3</button>
+      <button data-value="-">−</button>
+
+      <button data-value="0">0</button>
+      <button data-value=".">.</button>
+      <button data-action="equals" class="equals">=</button>
+      <button data-value="+">+</button>
+    </div>
+
+    <div class="buttons-grid sci-grid hidden">
+      <!-- Científica -->
+      <button data-fn="sin">sin</button>
+      <button data-fn="cos">cos</button>
+      <button data-fn="tan">tan</button>
+      <button data-fn="log">log</button>
+
+      <button data-fn="sqrt">√</button>
+      <button data-fn="pow2">x²</button>
+      <button data-fn="pow3">x³</button>
+      <button data-fn="fact">n!</button>
+
+      <button data-value="pi">π</button>
+      <button data-value="e">e</button>
+      <button data-fn="inv">1/x</button>
+      <button data-fn="sign">±</button>
+    </div>
+
+    <div class="history-suggestions">
+      <div class="history">
+        <h2>Historial</h2>
+        <ul id="history-list"></ul>
+      </div>
+      <div class="suggestions">
+        <h2>Sugerencias IA</h2>
+        <ul id="suggestions-list"></ul>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
